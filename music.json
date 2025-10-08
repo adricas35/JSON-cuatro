@@ -1,0 +1,39 @@
+
+
+[
+    {
+        "titulo": "Me quedo con tus besos",
+        "genero":"Vallenato",
+        "duracion": "5:12",
+        "artista":"Ivan Villazon"
+    },
+
+    {
+        "titulo": "Este loco que te mira",
+        "genero":"Salsa",
+        "duracion": "4:56",
+        "artista":"Marc Anthony"
+    },
+
+       {
+        "titulo": "Mal Amor",
+        "genero":"Popular",
+        "duracion": "2:43",
+        "artista":"Luis Alberto Posada"
+    },
+
+       {
+        "titulo": "Me sacaron del tenampa",
+        "genero":"Ranchera",
+        "duracion": "1:54",
+        "artista":"Cornelio Reyna"
+    },
+
+       {
+        "titulo": "No pude olvidarte",
+        "genero":"Vallenato",
+        "duracion": "4:59",
+        "artista":"Binomio De Oro"
+    }
+
+]
