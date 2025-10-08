@@ -1,0 +1,36 @@
+[
+    {
+        "titulo": "Coco",
+        "genero": "Animacion",
+        "duracion": "105 minutos",
+        "anio": 2027
+    },
+
+    {
+        "titulo": "Titanic",
+        "genero": "Romance",
+        "duracion": "194 minutos",
+        "anio": 1997
+    },
+
+    {
+        "titulo": "Barbie",
+        "genero": "Comedia fantástica",
+        "duracion": "114 minutos",
+        "anio": 2023
+    },
+
+    {
+        "titulo": "Matilda",
+        "genero": "Comedia, Drama, Fantasía",
+        "duracion": "98 minutos",
+        "anio": 1996
+    },
+
+    {
+        "titulo": "The Avengers",
+        "genero": "Ciencia ficción",
+        "duracion": "143 minutos",
+        "anio": 2012
+    }
+]

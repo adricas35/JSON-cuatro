@@ -5,9 +5,9 @@ const playList = document.getElementById("lista-musica");
 
 
 // funcion para recorrer la lista de musica y pintarlos en el dom
-function crearLista(data) {
+function crearListaMusic(data) {
     data.forEach(cancion => {
-        console.log("titulo: " + cancion.titulo + "\n" + " genero: " + cancion.genero + "\n" + "duracion: " + cancion.cancion + "artista: " + cancion.artista);
+        console.log("titulo: " + cancion.titulo + "\n" + " genero: " + cancion.genero + "\n" + "duracion: " + cancion.duracion+ "artista: " + cancion.artista);
         const info = document.createElement("li");
         const detalle = document.createElement("ul");
 
@@ -35,14 +35,14 @@ function crearLista(data) {
 
 
 // Function para consultar al json
-function cargarJson() {
+function cargarJsonMusic() {
     fetch("music.json")
 
         .then(response => response.json())
 
         .then(data => {
             console.log("Llegaron los datos con exito");
-            crearLista(data);
+            crearListaMusic(data);
         })
 
         .catch(error => {
@@ -54,8 +54,8 @@ function cargarJson() {
 
 
 // funcion para llamar el json mediante el click del boton
-const btnCargar = document.getElementById("btn-musica");
+const btnCargarMusica = document.getElementById("btn-musica");
 
-btnCargar.addEventListener("click", () => {
-    cargarJson();
+btnCargarMusica.addEventListener("click", () => {
+    cargarJsonMusic();
 });
