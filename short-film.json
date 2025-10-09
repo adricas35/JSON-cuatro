@@ -1,0 +1,36 @@
+[
+    {
+        "titulo": "Paperman",
+        "genero": "Animación, romance",
+        "duracion": "7 minutos",
+        "anio": 2012
+    },
+
+    {
+        "titulo": "Hair Love",
+        "genero": "Animación",
+        "duracion": "7 minutos",
+        "anio": 2019
+    },
+
+    {
+        "titulo": "Alma ",
+        "genero": "Animación",
+        "duracion": "6 minutos",
+        "anio": 2006
+    },
+
+    {
+        "titulo": "7:35 de la mañana",
+        "genero": "fición, comedia ",
+        "duracion": "9 minutos",
+        "anio": 2003
+    },
+
+    {
+        "titulo": "La Tierra llamando a Ana ",
+        "genero": "Romance/Drama",
+        "duracion": "21 minutos",
+        "anio": 2019
+    }
+]

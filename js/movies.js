@@ -6,8 +6,11 @@ const movieList = document.getElementById("lista-peliculas");
 
 // funcion para recorrer la lista de musica y pintarlos en el dom
 function crearListaMovies(data) {
+    movieList.innerHTML ="";
     data.forEach(pelicula => {
         console.log("titulo: " + pelicula.titulo + "\n" + " genero: " + pelicula.genero + "\n" + "duracion: " + pelicula.duracion + "anio: " + pelicula.anio);
+
+        // movieList.innerHTML ="";
 
         const info = document.createElement("li");
         const detalle = document.createElement("ul");

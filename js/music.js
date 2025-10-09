@@ -6,6 +6,7 @@ const playList = document.getElementById("lista-musica");
 
 // funcion para recorrer la lista de musica y pintarlos en el dom
 function crearListaMusic(data) {
+    playList.innerHTML ="";
     data.forEach(cancion => {
         console.log("titulo: " + cancion.titulo + "\n" + " genero: " + cancion.genero + "\n" + "duracion: " + cancion.duracion+ "artista: " + cancion.artista);
         const info = document.createElement("li");
